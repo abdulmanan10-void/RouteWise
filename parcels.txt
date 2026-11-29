@@ -1,0 +1,10 @@
+1001|1|Warehouse|Airport|2.5|3|1|0|1
+1002|2|Warehouse|Hospital|1|9|1|1|5
+1003|3|Warehouse|University|4.2|5|1|0|2
+1004|4|Warehouse|Residential Area|0.8|5|1|0|3
+1005|1|Warehouse|Railway Station|7.5|8|1|1|6
+1006|2|Warehouse|Industrial Area|12|2|1|0|4
+1007|3|Warehouse|City Center|3.3|9|1|1|7
+1008|4|Warehouse|Airport|6.1|1|0|0|0
+1009|1|Warehouse|Hospital|0.5|7|1|1|8
+1010|2|Warehouse|University|2.2|4|0|0|0
