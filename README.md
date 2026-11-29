@@ -1,16 +1,6 @@
 # RouteWise - Smart Delivery and Route Optimization System
 
-**Course:** DSA-LAB (CL2001 Data Structures Lab)
-**Section:** BCS-3C
 **Project type:** C++ console application, built with Microsoft Visual Studio
-
-## Team Members
-
-| Roll Number | Name |
-|---|---|
-| 25F-0702 | Muhammad Hamza Nasir |
-| 25F-0507 | Abdul Manan |
-| 25F-0807 | Muhammad Ali Shahid |
 
 ## Project Overview
 
@@ -83,7 +73,25 @@ The program loads these files when it starts and saves them after every change a
 
 ## Menu
 
-1 Register Customer, 2 Register Parcel, 3 Search Parcel, 4 Add Normal Delivery Request, 5 Add Urgent Delivery Request, 6 Process Next Delivery, 7 Mark Parcel as Delivered, 8 Undo Last Operation, 9 Display Pending Deliveries, 10 Display Parcel Records, 11 Display City Network (add location, add road, display, load sample), 12 BFS, 13 DFS, 14 Shortest Route, 15 Minimum Delivery Network (MST), 16 Compare BST and AVL, 17 System Statistics, 18 Exit, 19 Load Demo Data (extra).
+1. Register Customer 
+2. Register Parcel
+3. Search Parcel
+4. Add Normal Delivery Request
+5. Add Urgent Delivery Request
+6. Process Next Delivery
+7. Mark Parcel as Delivered
+8. Undo Last Operation
+9. Display Pending Deliveries
+10. Display Parcel Records
+11. Display City Network (add location, add road, display, load sample)
+12. BFS
+13. DFS
+14. Shortest Route
+15. Minimum Delivery Network (MST)
+16. Compare BST and AVL
+17. System Statistics
+18. Exit
+19. Load Demo Data
 
 ## Demo Walkthrough
 
